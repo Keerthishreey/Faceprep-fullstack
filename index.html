@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <h2>TaskFlow</h2>
+        <button id="themeToggle">🌙 Toggle Theme</button>
+        <p class="stats" id="stats">0 / 0 completed</p>
+    </aside>
+
+    <main class="main">
+        <h1>My Tasks</h1>
+
+        <div class="controls">
+            <input type="text" id="taskInput" placeholder="Task name">
+            <input type="date" id="dueDate">
+
+            <select id="category">
+                <option>Work</option>
+                <option>Personal</option>
+                <option>Study</option>
+            </select>
+
+            <select id="priority">
+                <option value="high">High</option>
+                <option value="medium" selected>Medium</option>
+                <option value="low">Low</option>
+            </select>
+
+            <label class="daily-box">
+                <input type="checkbox" id="dailyTask"> Daily
+            </label>
+
+            <button id="addBtn">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
